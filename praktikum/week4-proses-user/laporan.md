@@ -1,13 +1,13 @@
 
-# Laporan Praktikum Minggu [X]
-Topik: [Tuliskan judul topik, misalnya "Arsitektur Sistem Operasi dan Kernel"]
+# Laporan Praktikum Minggu 4
+Topik: Manajemen Proses dan User di Linux
 
 ---
 
 ## Identitas
-- **Nama**  : [Nama Mahasiswa]  
-- **NIM**   : [NIM Mahasiswa]  
-- **Kelas** : [Kelas]
+- **Nama**  : [Safyra Azahro]  
+- **NIM**   : [250320586]  
+- **Kelas** : [1DSRA]
 
 ---
 
@@ -61,11 +61,13 @@ Tuliskan 2–3 poin kesimpulan dari praktikum ini.
 
 ## Quiz
 1. [Pertanyaan 1]  
-   **Jawaban:**  
-2. [Pertanyaan 2]  
-   **Jawaban:**  
-3. [Pertanyaan 3]  
-   **Jawaban:**  
+   **Sebagai sistem pertama yang berjalan setelah kernel Linux di-boot, yang bertugas memulai, mengelola, dan menghentikan semua proses dan layanan lainnya yang diperlukan agar sistem operasi berfungsi dan berjalan. systemd sendiri adalah sistem init modern yang menggantikan sistem init lama (seperti SysVinit), menawarkan lebih banyak fleksibilitas, efisiensi, dan fitur manajemen layanan yang canggih.**
+   
+3. [Pertanyaan 2]  
+   **Perbedaan utama adalah kill menghentikan satu proses berdasarkan ID Proses (PID), sedangkan killall menghentikan semua proses yang cocok berdasarkan nama prosesnya. kill menawarkan presisi lebih tinggi untuk menargetkan satu proses, sementara killall lebih fleksibel untuk mematikan semua instance dari program tertentu secara sekaligus.**
+   
+5. [Pertanyaan 3]  
+   **User root memiliki hak istimewa di sistem Linux karena ia adalah akun administrator dengan akses tanpa batas ke semua file dan fungsi sistem, yang diperlukan untuk tugas-tugas seperti menginstal perangkat lunak, mengelola pengguna, dan mengubah konfigurasi sistem. Meskipun diperlukan untuk kelancaran operasi, hak ini membuat root sangat berbahaya jika disalahgunakan, sehingga praktik terbaik adalah membatasi penggunaan akses root secara langsung dan menggunakannya hanya saat benar-benar diperlukan melalui perintah sudo.**  
 
 ---
 
