@@ -151,7 +151,7 @@ Hasil Analisis Simulasi LRU Cache – Media Sosial (Versi Singkat)
 ```
 ```
 
----
+----
 
 ## Analisis
 | No | Peran                                   | Nama                     | Tugas                                                                                                                                                                                                                                                                                                        |
