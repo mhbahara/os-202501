@@ -2,18 +2,18 @@
 
 Simulasi algoritma CPU Scheduling untuk **First Come First Serve (FCFS)** dan **Shortest Job First (SJF)** dalam bentuk aplikasi terminal berbasis Python.
 
-## 📋 Fitur
+##  Fitur
 
-- ✅ Algoritma FCFS (First Come First Serve)
-- ✅ Algoritma SJF (Shortest Job First) - Non-preemptive
-- ✅ Input dari CSV file atau manual
-- ✅ Output tabel hasil scheduling
-- ✅ Gantt Chart visual
-- ✅ Perhitungan metrik (Average Waiting Time & Turnaround Time)
-- ✅ Export hasil ke CSV
-- ✅ Docker support untuk reproducible environment
+-  Algoritma FCFS (First Come First Serve)
+-  Algoritma SJF (Shortest Job First) - Non-preemptive
+-  Input dari CSV file atau manual
+-  Output tabel hasil scheduling
+-  Gantt Chart visual
+-  Perhitungan metrik (Average Waiting Time & Turnaround Time)
+-  Export hasil ke CSV
+-  Docker support untuk reproducible environment
 
-## 🚀 Cara Menjalankan
+##  Cara Menjalankan
 
 ### Opsi 1: Run Langsung dengan Python
 
@@ -45,7 +45,7 @@ docker run -it cpu-scheduler
 docker run -it -v $(pwd)/data:/app/data cpu-scheduler
 ```
 
-## 📁 Struktur File
+##  Struktur File
 
 ```
 code/
@@ -56,7 +56,7 @@ code/
     └── sample_processes.csv  # Sample dataset
 ```
 
-## 📊 Format Input CSV
+##  Format Input CSV
 
 File CSV harus memiliki header dan format sebagai berikut:
 
@@ -73,7 +73,7 @@ P4,3,6
 - `arrival_time`: Waktu kedatangan proses (integer)
 - `burst_time`: Waktu eksekusi yang dibutuhkan (integer)
 
-## 🎮 Cara Penggunaan
+##  Cara Penggunaan
 
 ### Menu Utama
 
@@ -119,7 +119,7 @@ GANTT CHART:
 |      0      |    5    |        8          |      16       |22
 ```
 
-## 📐 Rumus Perhitungan
+##  Rumus Perhitungan
 
 ### Waiting Time
 ```
@@ -142,7 +142,7 @@ Avg WT = Σ(Waiting Time) / n
 Avg TAT = Σ(Turnaround Time) / n
 ```
 
-## 🧪 Testing dengan Sample Data
+##  Testing dengan Sample Data
 
 Program sudah menyediakan sample data yang bisa digunakan:
 
@@ -160,13 +160,13 @@ Sample data yang digunakan:
 - P3: Arrival=2, Burst=8
 - P4: Arrival=3, Burst=6
 
-## 📤 Export Hasil
+##  Export Hasil
 
 Setelah menjalankan scheduling, program akan menanyakan apakah ingin export hasil ke CSV:
 
 ```
 Export hasil ke CSV? (y/n): y
-✓ Hasil disimpan ke: results_fcfs.csv
+ Hasil disimpan ke: results_fcfs.csv
 ```
 
 File CSV yang dihasilkan berisi:
@@ -178,7 +178,7 @@ File CSV yang dihasilkan berisi:
 - Waiting Time
 - Turnaround Time
 
-## 🔧 Troubleshooting
+##  Troubleshooting
 
 ### Error: ModuleNotFoundError
 **Solusi:** Pastikan Python 3.8+ terinstall
@@ -195,7 +195,7 @@ sudo docker run -it cpu-scheduler
 ### File CSV tidak ditemukan
 **Solusi:** Pastikan file CSV ada di folder yang benar dan path-nya sesuai
 
-## 📚 Referensi Algoritma
+##  Referensi Algoritma
 
 ### FCFS (First Come First Serve)
 - **Karakteristik:** Non-preemptive
@@ -207,13 +207,13 @@ sudo docker run -it cpu-scheduler
 - **Kelebihan:** Optimal untuk meminimalkan average waiting time
 - **Kekurangan:** Starvation untuk proses dengan burst time besar
 
-## 👥 Kontributor
+##  Kontributor
 
 - Developer:
 - Mata Kuliah: Sistem Operasi
 - Praktikum Minggu 15 - Modul A
 
-## 📝 Lisensi
+##  Lisensi
 
 Project ini dibuat untuk keperluan praktikum mata kuliah Sistem Operasi.
 
