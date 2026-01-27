@@ -38,31 +38,31 @@ Menggunakan GitHub sebagai platform kolaborasi tim untuk version control, dokume
 - Input data halaman atau memori untuk simulasi LRU.
 - Menampilkan hasil simulasi: waktu tunggu, urutan pelayanan, page fault, dan performa memori.
 
-1. Simulasi FCFS
+2. Simulasi FCFS
 Modul penjadwalan antrian kasir.
 Fungsi:
 - Mengurutkan pemesanan berdasarkan arrival time.
 - Menghitung waktu tunggu (waiting time) dan lama pelayanan (turnaround time).
 - Menghasilkan laporan simulasi antrian.
 
-1. Simulasi LRU
+3. Simulasi LRU
 Modul manajemen memori.
 Fungsi:
 - Menentukan halaman yang diganti saat memori penuh.
 - Menghitung jumlah page fault.
 - Menampilkan urutan halaman dan status memori secara dinamis.
 
-1. Database / Penyimpanan Data
+4. Database / Penyimpanan Data
 - Menyimpan data pelanggan dan transaksi.
 - Menyimpan data halaman dan riwayat akses memori.
 - Bisa menggunakan file JSON/CSV untuk proyek sederhana atau SQLite untuk proyek lebih kompleks.
 
-1. Controller / Logic
+5. Controller / Logic
 - Modul yang menghubungkan UI dengan simulasi FCFS dan LRU.
 - Mengatur alur data masuk, eksekusi simulasi, dan output hasil.
 - Mengimplementasikan aturan algoritma dan logika perhitungan.
 
-1. Kolaborasi GitHub
+6. Kolaborasi GitHub
 - Version control untuk source code.
 - Branching untuk fitur FCFS, LRU, dan UI.
 - Pull request dan code review antar anggota tim.
@@ -85,7 +85,7 @@ LRU digunakan untuk menentukan halaman atau konten mana yang harus diganti ketik
   
 
 
-## Demo Menalankan Aplikasi
+## Demo Menjalankan Aplikasi
 
 - Skenario 1 (FCFS): untuk memuat data/sample_processes.csv dan menampilkan simulasi antrian kasir dengan algoritma FCFS, menampilkan waktu tunggu dan waktu selesai setiap pemesanan
 - Skenario 2 (LRU): untuk memuat data/sample_processes.csv dan mengamati simulasi page replacement LRU dengan menampilkan chat (WA,IG,TT,TWITER)
