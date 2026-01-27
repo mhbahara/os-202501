@@ -8,7 +8,7 @@
 ### A. Latar Belakang
 Sistem Operasi berperan penting dalam mengatur bagaimana proses dijalankan serta bagaimana memori dialokasikan agar sistem dapat berjalan optimal. Konsep inti seperti penjadwalan CPU dan manajemen memori seringkali bersifat abstrak, sehingga diperlukan pendekatan praktis untuk mendemonstrasikannya melalui analogi kegiatan sehari-hari.
 
-Dalam proyek ini, dilakukan simulasi algoritma **First Come First Serve (FCFS)** menggunakan studi kasus antrean kasir dan algoritma **Page Replacement FIFO** menggunakan studi kasus manajemen RAM pada ponsel. Simulasi ini dikembangkan menggunakan Python untuk memberikan visualisasi konkret mengenai waktu tunggu (*waiting time*) dan kesalahan halaman (*page fault*).
+Dalam proyek ini, dilakukan simulasi algoritma **First Come First Serve (FCFS)** menggunakan studi kasus antrean kasir dan algoritma **Page Replacement FIFO** menggunakan studi kasus manajemen RAM pada laptop. Simulasi ini dikembangkan menggunakan Python untuk memberikan visualisasi konkret mengenai waktu tunggu (*waiting time*) dan kesalahan halaman (*page fault*).
 
 ### B. Tujuan Proyek
 Tujuan dari proyek kelompok ini adalah sebagai berikut:
